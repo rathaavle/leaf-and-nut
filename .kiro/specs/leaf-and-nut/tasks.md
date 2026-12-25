@@ -32,10 +32,10 @@ Build the LEAF & NUT Woodland Tic-Tac-Toe application from scratch. Tasks are or
   - [x] 3.5. Implement `getInitialState()`, `getNewGameState(state)`, and `getResetState()` helpers
         _Requirements: 1.1, 6.1–6.5, 7.1–7.4_
 
-- [ ] 4. Build SVG symbol components
-  - [ ] 4.1. Create the inline `LeafSVG` component (48×48, pixel-art leaf in `#A5D65B`/`#77A942`) for LEAF's X symbol
+- [x] 4. Build SVG symbol components
+  - [x] 4.1. Create the inline `LeafSVG` component (48×48, pixel-art leaf in `#A5D65B`/`#77A942`) for LEAF's X symbol
         _Requirements: 10.3_
-  - [ ] 4.2. Create the inline `AcornSVG` component (48×48, pixel-art acorn in `#A96E3B`/`#81502F`) for NUT's O symbol
+  - [x] 4.2. Create the inline `AcornSVG` component (48×48, pixel-art acorn in `#A96E3B`/`#81502F`) for NUT's O symbol
         _Requirements: 10.4_
 
 - [ ] 5. Build UI components

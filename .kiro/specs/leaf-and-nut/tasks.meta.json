@@ -106,6 +106,37 @@
         "chatSessionId": "sess_d71714b7-c233-4070-b369-8bd78b7ecf5b",
         "timestamp": 1798186880843
       }
+    ],
+    "4.1. Create the inline `LeafSVG` component (48×48, pixel-art leaf in `#A5D65B`/`#77A942`) for LEAF's X symbol": [
+      {
+        "executionId": "4113930c-2975-4c28-ad38-66ff8c38b854",
+        "chatSessionId": "sess_bfb49dd0-34e5-4fb3-b7c6-6dbe63f6ec8b",
+        "timestamp": 1798187019575
+      },
+      {
+        "executionId": "4113930c-2975-4c28-ad38-66ff8c38b854",
+        "chatSessionId": "sess_bfb49dd0-34e5-4fb3-b7c6-6dbe63f6ec8b",
+        "timestamp": 1798187053655
+      }
+    ],
+    "4.2. Create the inline `AcornSVG` component (48×48, pixel-art acorn in `#A96E3B`/`#81502F`) for NUT's O symbol": [
+      {
+        "executionId": "4113930c-2975-4c28-ad38-66ff8c38b854",
+        "chatSessionId": "sess_bfb49dd0-34e5-4fb3-b7c6-6dbe63f6ec8b",
+        "timestamp": 1798187058965
+      },
+      {
+        "executionId": "4113930c-2975-4c28-ad38-66ff8c38b854",
+        "chatSessionId": "sess_bfb49dd0-34e5-4fb3-b7c6-6dbe63f6ec8b",
+        "timestamp": 1798187069019
+      }
+    ],
+    "4. Build SVG symbol components": [
+      {
+        "executionId": "4113930c-2975-4c28-ad38-66ff8c38b854",
+        "chatSessionId": "sess_bfb49dd0-34e5-4fb3-b7c6-6dbe63f6ec8b",
+        "timestamp": 1798187069425
+      }
     ]
   }
 }
