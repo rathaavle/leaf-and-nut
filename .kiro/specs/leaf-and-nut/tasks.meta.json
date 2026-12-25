@@ -33,6 +33,32 @@
         "chatSessionId": "sess_5454d874-fa4e-4d06-9ea6-154c923fc23f",
         "timestamp": 1798186502456
       }
+    ],
+    "2.1. Extend `tailwind.config.ts` with the full color palette (`deep-forest`, `night-sky`, `forest-green`, `leaf-green`, `acorn-brown`, `warm-wood`, `cream`, `golden-light`) and font family entries": [
+      {
+        "executionId": "45239493-4f14-461e-b817-d9edc80fb89c",
+        "chatSessionId": "sess_db16d0aa-5876-4b7c-8fe5-45302380d89d",
+        "timestamp": 1798186605766
+      },
+      {
+        "executionId": "45239493-4f14-461e-b817-d9edc80fb89c",
+        "chatSessionId": "sess_db16d0aa-5876-4b7c-8fe5-45302380d89d",
+        "timestamp": 1798186711089
+      }
+    ],
+    "2.2. Write `src/app/globals.css` with Tailwind directives, CSS custom properties, pixel-border utility classes, and `@media (prefers-reduced-motion)` overrides": [
+      {
+        "executionId": "45239493-4f14-461e-b817-d9edc80fb89c",
+        "chatSessionId": "sess_db16d0aa-5876-4b7c-8fe5-45302380d89d",
+        "timestamp": 1798186714906
+      }
+    ],
+    "2. Configure the design system": [
+      {
+        "executionId": "45239493-4f14-461e-b817-d9edc80fb89c",
+        "chatSessionId": "sess_db16d0aa-5876-4b7c-8fe5-45302380d89d",
+        "timestamp": 1798186715233
+      }
     ]
   }
 }

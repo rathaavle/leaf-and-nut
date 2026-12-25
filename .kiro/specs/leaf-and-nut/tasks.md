@@ -14,10 +14,10 @@ Build the LEAF & NUT Woodland Tic-Tac-Toe application from scratch. Tasks are or
   - [x] 1.3. Create the `public/assets/characters/` and `public/assets/environment/` directories with `.gitkeep` files
         _Requirements: 10.8_
 
-- [ ] 2. Configure the design system
-  - [ ] 2.1. Extend `tailwind.config.ts` with the full color palette (`deep-forest`, `night-sky`, `forest-green`, `leaf-green`, `acorn-brown`, `warm-wood`, `cream`, `golden-light`) and font family entries
+- [x] 2. Configure the design system
+  - [x] 2.1. Extend `tailwind.config.ts` with the full color palette (`deep-forest`, `night-sky`, `forest-green`, `leaf-green`, `acorn-brown`, `warm-wood`, `cream`, `golden-light`) and font family entries
         _Requirements: 10.6_
-  - [ ] 2.2. Write `src/app/globals.css` with Tailwind directives, CSS custom properties, pixel-border utility classes, and `@media (prefers-reduced-motion)` overrides
+  - [x] 2.2. Write `src/app/globals.css` with Tailwind directives, CSS custom properties, pixel-border utility classes, and `@media (prefers-reduced-motion)` overrides
         _Requirements: 10.1, 12.6_
 
 - [ ] 3. Implement game types and logic
