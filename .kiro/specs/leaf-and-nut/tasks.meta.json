@@ -59,6 +59,53 @@
         "chatSessionId": "sess_db16d0aa-5876-4b7c-8fe5-45302380d89d",
         "timestamp": 1798186715233
       }
+    ],
+    "3. Implement game types and logic": [
+      {
+        "executionId": "1f3b7fab-eec4-412c-9a94-24eccce66b45",
+        "chatSessionId": "sess_d71714b7-c233-4070-b369-8bd78b7ecf5b",
+        "timestamp": 1798186829084
+      },
+      {
+        "executionId": "1f3b7fab-eec4-412c-9a94-24eccce66b45",
+        "chatSessionId": "sess_d71714b7-c233-4070-b369-8bd78b7ecf5b",
+        "timestamp": 1798186881259
+      }
+    ],
+    "3.1. Create `src/lib/gameTypes.ts` with `CellValue`, `Player`, `GameStatus`, `ScoreState`, `GameState`, and `WINNING_COMBINATIONS`": [
+      {
+        "executionId": "1f3b7fab-eec4-412c-9a94-24eccce66b45",
+        "chatSessionId": "sess_d71714b7-c233-4070-b369-8bd78b7ecf5b",
+        "timestamp": 1798186867201
+      }
+    ],
+    "3.2. Implement `checkWinner(board)` in `src/lib/gameLogic.ts` covering all eight winning combinations": [
+      {
+        "executionId": "1f3b7fab-eec4-412c-9a94-24eccce66b45",
+        "chatSessionId": "sess_d71714b7-c233-4070-b369-8bd78b7ecf5b",
+        "timestamp": 1798186870742
+      }
+    ],
+    "3.3. Implement `checkDraw(board)` in `src/lib/gameLogic.ts`": [
+      {
+        "executionId": "1f3b7fab-eec4-412c-9a94-24eccce66b45",
+        "chatSessionId": "sess_d71714b7-c233-4070-b369-8bd78b7ecf5b",
+        "timestamp": 1798186874837
+      }
+    ],
+    "3.4. Implement `makeMove(state, index)` as a pure function: guard occupied-cell and game-over cases; return new state on valid move": [
+      {
+        "executionId": "1f3b7fab-eec4-412c-9a94-24eccce66b45",
+        "chatSessionId": "sess_d71714b7-c233-4070-b369-8bd78b7ecf5b",
+        "timestamp": 1798186877709
+      }
+    ],
+    "3.5. Implement `getInitialState()`, `getNewGameState(state)`, and `getResetState()` helpers": [
+      {
+        "executionId": "1f3b7fab-eec4-412c-9a94-24eccce66b45",
+        "chatSessionId": "sess_d71714b7-c233-4070-b369-8bd78b7ecf5b",
+        "timestamp": 1798186880843
+      }
     ]
   }
 }

@@ -20,16 +20,16 @@ Build the LEAF & NUT Woodland Tic-Tac-Toe application from scratch. Tasks are or
   - [x] 2.2. Write `src/app/globals.css` with Tailwind directives, CSS custom properties, pixel-border utility classes, and `@media (prefers-reduced-motion)` overrides
         _Requirements: 10.1, 12.6_
 
-- [ ] 3. Implement game types and logic
-  - [ ] 3.1. Create `src/lib/gameTypes.ts` with `CellValue`, `Player`, `GameStatus`, `ScoreState`, `GameState`, and `WINNING_COMBINATIONS`
+- [x] 3. Implement game types and logic
+  - [x] 3.1. Create `src/lib/gameTypes.ts` with `CellValue`, `Player`, `GameStatus`, `ScoreState`, `GameState`, and `WINNING_COMBINATIONS`
         _Requirements: 2.1, 3.1, 3.2, 3.3_
-  - [ ] 3.2. Implement `checkWinner(board)` in `src/lib/gameLogic.ts` covering all eight winning combinations
+  - [x] 3.2. Implement `checkWinner(board)` in `src/lib/gameLogic.ts` covering all eight winning combinations
         _Requirements: 3.1, 3.2, 3.3_
-  - [ ] 3.3. Implement `checkDraw(board)` in `src/lib/gameLogic.ts`
+  - [x] 3.3. Implement `checkDraw(board)` in `src/lib/gameLogic.ts`
         _Requirements: 4.1_
-  - [ ] 3.4. Implement `makeMove(state, index)` as a pure function: guard occupied-cell and game-over cases; return new state on valid move
+  - [x] 3.4. Implement `makeMove(state, index)` as a pure function: guard occupied-cell and game-over cases; return new state on valid move
         _Requirements: 2.1, 2.2, 2.3, 2.6_
-  - [ ] 3.5. Implement `getInitialState()`, `getNewGameState(state)`, and `getResetState()` helpers
+  - [x] 3.5. Implement `getInitialState()`, `getNewGameState(state)`, and `getResetState()` helpers
         _Requirements: 1.1, 6.1–6.5, 7.1–7.4_
 
 - [ ] 4. Build SVG symbol components
