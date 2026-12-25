@@ -6,12 +6,12 @@ Build the LEAF & NUT Woodland Tic-Tac-Toe application from scratch. Tasks are or
 
 ## Tasks
 
-- [ ] 1. Initialize the Next.js project
-  - [ ] 1.1. Run `create-next-app` with TypeScript, Tailwind CSS, App Router, and `src/` directory layout
+- [x] 1. Initialize the Next.js project
+  - [x] 1.1. Run `create-next-app` with TypeScript, Tailwind CSS, App Router, and `src/` directory layout
         _Requirements: 1.1_
-  - [ ] 1.2. Install `lucide-react` and configure Google Fonts (`Press Start 2P`, `VT323`) in `app/layout.tsx` via `next/font/google`
+  - [x] 1.2. Install `lucide-react` and configure Google Fonts (`Press Start 2P`, `VT323`) in `app/layout.tsx` via `next/font/google`
         _Requirements: 10.7_
-  - [ ] 1.3. Create the `public/assets/characters/` and `public/assets/environment/` directories with `.gitkeep` files
+  - [x] 1.3. Create the `public/assets/characters/` and `public/assets/environment/` directories with `.gitkeep` files
         _Requirements: 10.8_
 
 - [ ] 2. Configure the design system
