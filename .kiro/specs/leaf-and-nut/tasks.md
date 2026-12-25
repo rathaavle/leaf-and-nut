@@ -38,20 +38,20 @@ Build the LEAF & NUT Woodland Tic-Tac-Toe application from scratch. Tasks are or
   - [x] 4.2. Create the inline `AcornSVG` component (48×48, pixel-art acorn in `#A96E3B`/`#81502F`) for NUT's O symbol
         _Requirements: 10.4_
 
-- [ ] 5. Build UI components
-  - [ ] 5.1. Create `src/components/GameHeader.tsx`: wooden sign panel with `LEAF & NUT` title, subtitle, and decorative SVG woodland accents (leaves, acorns, mushrooms)
+- [x] 5. Build UI components
+  - [x] 5.1. Create `src/components/GameHeader.tsx`: wooden sign panel with `LEAF & NUT` title, subtitle, and decorative SVG woodland accents (leaves, acorns, mushrooms)
         _Requirements: 8.1, 8.2, 8.3_
-  - [ ] 5.2. Create `src/components/RoundInfo.tsx`: wooden panel displaying round number, LEAF wins, Draws, NUT wins
+  - [x] 5.2. Create `src/components/RoundInfo.tsx`: wooden panel displaying round number, LEAF wins, Draws, NUT wins
         _Requirements: 5.1, 5.2_
-  - [ ] 5.3. Create `src/components/PlayerCard.tsx`: character panel with player name, win count, SVG character artwork placeholder, active/winner visual states
+  - [x] 5.3. Create `src/components/PlayerCard.tsx`: character panel with player name, win count, SVG character artwork placeholder, active/winner visual states
         _Requirements: 9.1, 9.2, 9.3, 9.4, 9.5_
-  - [ ] 5.4. Create `src/components/GameCell.tsx`: individual board tile with `LeafSVG`/`AcornSVG`/empty rendering, win-highlight styling, `role="button"`, `aria-label`, keyboard handler
+  - [x] 5.4. Create `src/components/GameCell.tsx`: individual board tile with `LeafSVG`/`AcornSVG`/empty rendering, win-highlight styling, `role="button"`, `aria-label`, keyboard handler
         _Requirements: 2.1, 2.3, 3.6, 10.2, 12.2, 12.3_
-  - [ ] 5.5. Create `src/components/GameBoard.tsx`: 3×3 grid of `GameCell` components, passes `isWinning` and `disabled` props
+  - [x] 5.5. Create `src/components/GameBoard.tsx`: 3×3 grid of `GameCell` components, passes `isWinning` and `disabled` props
         _Requirements: 10.2, 2.6_
-  - [ ] 5.6. Create `src/components/GameStatus.tsx`: contextual message banner with lookup map for all five status strings
+  - [x] 5.6. Create `src/components/GameStatus.tsx`: contextual message banner with lookup map for all five status strings
         _Requirements: 2.4, 2.5, 3.4, 3.5, 4.2_
-  - [ ] 5.7. Create `src/components/GameControls.tsx`: "NEW GAME" and "RESET SCORE" wooden buttons with accessible labels
+  - [x] 5.7. Create `src/components/GameControls.tsx`: "NEW GAME" and "RESET SCORE" wooden buttons with accessible labels
         _Requirements: 6.1, 7.1, 12.2_
 
 - [ ] 6. Integrate components in GamePage
