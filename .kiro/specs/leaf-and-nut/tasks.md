@@ -54,16 +54,16 @@ Build the LEAF & NUT Woodland Tic-Tac-Toe application from scratch. Tasks are or
   - [x] 5.7. Create `src/components/GameControls.tsx`: "NEW GAME" and "RESET SCORE" wooden buttons with accessible labels
         _Requirements: 6.1, 7.1, 12.2_
 
-- [ ] 6. Integrate components in GamePage
-  - [ ] 6.1. Convert `src/app/page.tsx` to a `"use client"` component; initialize state with `getInitialState()`
+- [x] 6. Integrate components in GamePage
+  - [x] 6.1. Convert `src/app/page.tsx` to a `"use client"` component; initialize state with `getInitialState()`
         _Requirements: 1.1–1.5_
-  - [ ] 6.2. Wire `handleCellClick` to `makeMove`, update state, detect win/draw
+  - [x] 6.2. Wire `handleCellClick` to `makeMove`, update state, detect win/draw
         _Requirements: 2.1, 2.2, 3.7, 4.3_
-  - [ ] 6.3. Wire `handleNewGame` to `getNewGameState`; increment round counter only when previous round was completed
+  - [x] 6.3. Wire `handleNewGame` to `getNewGameState`; increment round counter only when previous round was completed
         _Requirements: 6.1–6.5_
-  - [ ] 6.4. Wire `handleResetScore` to `getResetState`
+  - [x] 6.4. Wire `handleResetScore` to `getResetState`
         _Requirements: 7.1–7.4_
-  - [ ] 6.5. Compose all components in the page with correct desktop layout (PlayerCard left, GameBoard center, PlayerCard right)
+  - [x] 6.5. Compose all components in the page with correct desktop layout (PlayerCard left, GameBoard center, PlayerCard right)
         _Requirements: 9.1, 9.2, 11.1_
 
 - [ ] 7. Implement responsive layout
