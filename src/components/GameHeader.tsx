@@ -1,6 +1,6 @@
 export function GameHeader() {
   return (
-    <header className="w-full flex flex-col items-center py-6 px-4">
+    <header className="w-full max-w-full overflow-x-hidden flex flex-col items-center py-6 px-4">
       {/* Wooden sign panel */}
       <div className="wooden-panel rounded-sm px-8 py-5 flex flex-col items-center gap-3 w-full max-w-2xl relative">
         {/* Decorative top rope/nail hints */}
@@ -19,11 +19,11 @@ export function GameHeader() {
           >
             <rect x="11" y="3" width="2" height="2" fill="#A5D65B" />
             <rect x="10" y="5" width="4" height="2" fill="#A5D65B" />
-            <rect x="8"  y="7" width="8" height="2" fill="#A5D65B" />
-            <rect x="6"  y="9" width="12" height="2" fill="#A5D65B" />
-            <rect x="8"  y="11" width="8" height="2" fill="#A5D65B" />
+            <rect x="8" y="7" width="8" height="2" fill="#A5D65B" />
+            <rect x="6" y="9" width="12" height="2" fill="#A5D65B" />
+            <rect x="8" y="11" width="8" height="2" fill="#A5D65B" />
             <rect x="11" y="13" width="2" height="6" fill="#77A942" />
-            <rect x="11" y="7"  width="2" height="8" fill="#77A942" />
+            <rect x="11" y="7" width="2" height="8" fill="#77A942" />
           </svg>
 
           {/* Mushroom accent */}
@@ -35,17 +35,17 @@ export function GameHeader() {
             aria-hidden="true"
           >
             {/* Cap */}
-            <rect x="8"  y="4"  width="8"  height="2" fill="#C03030" />
-            <rect x="6"  y="6"  width="12" height="4" fill="#C03030" />
-            <rect x="4"  y="10" width="16" height="2" fill="#C03030" />
+            <rect x="8" y="4" width="8" height="2" fill="#C03030" />
+            <rect x="6" y="6" width="12" height="4" fill="#C03030" />
+            <rect x="4" y="10" width="16" height="2" fill="#C03030" />
             {/* Spots */}
-            <rect x="8"  y="6"  width="2"  height="2" fill="#FFF0CE" />
-            <rect x="14" y="8"  width="2"  height="2" fill="#FFF0CE" />
+            <rect x="8" y="6" width="2" height="2" fill="#FFF0CE" />
+            <rect x="14" y="8" width="2" height="2" fill="#FFF0CE" />
             {/* Stem */}
-            <rect x="9"  y="12" width="6"  height="2" fill="#FFF0CE" />
-            <rect x="10" y="14" width="4"  height="4" fill="#FFF0CE" />
+            <rect x="9" y="12" width="6" height="2" fill="#FFF0CE" />
+            <rect x="10" y="14" width="4" height="4" fill="#FFF0CE" />
             {/* Stem base */}
-            <rect x="8"  y="18" width="8"  height="2" fill="#D4C0A0" />
+            <rect x="8" y="18" width="8" height="2" fill="#D4C0A0" />
           </svg>
 
           {/* Title */}
@@ -61,14 +61,14 @@ export function GameHeader() {
             height="20"
             aria-hidden="true"
           >
-            <rect x="8"  y="4"  width="8"  height="2" fill="#C03030" />
-            <rect x="6"  y="6"  width="12" height="4" fill="#C03030" />
-            <rect x="4"  y="10" width="16" height="2" fill="#C03030" />
-            <rect x="14" y="6"  width="2"  height="2" fill="#FFF0CE" />
-            <rect x="8"  y="8"  width="2"  height="2" fill="#FFF0CE" />
-            <rect x="9"  y="12" width="6"  height="2" fill="#FFF0CE" />
-            <rect x="10" y="14" width="4"  height="4" fill="#FFF0CE" />
-            <rect x="8"  y="18" width="8"  height="2" fill="#D4C0A0" />
+            <rect x="8" y="4" width="8" height="2" fill="#C03030" />
+            <rect x="6" y="6" width="12" height="4" fill="#C03030" />
+            <rect x="4" y="10" width="16" height="2" fill="#C03030" />
+            <rect x="14" y="6" width="2" height="2" fill="#FFF0CE" />
+            <rect x="8" y="8" width="2" height="2" fill="#FFF0CE" />
+            <rect x="9" y="12" width="6" height="2" fill="#FFF0CE" />
+            <rect x="10" y="14" width="4" height="4" fill="#FFF0CE" />
+            <rect x="8" y="18" width="8" height="2" fill="#D4C0A0" />
           </svg>
 
           {/* Acorn accent (small) */}
@@ -80,12 +80,12 @@ export function GameHeader() {
             aria-hidden="true"
           >
             <rect x="11" y="1" width="2" height="2" fill="#81502F" />
-            <rect x="7"  y="3" width="10" height="4" fill="#81502F" />
-            <rect x="7"  y="7" width="10" height="2" fill="#A96E3B" />
-            <rect x="7"  y="9" width="10" height="4" fill="#A96E3B" />
-            <rect x="9"  y="13" width="6" height="4" fill="#A96E3B" />
+            <rect x="7" y="3" width="10" height="4" fill="#81502F" />
+            <rect x="7" y="7" width="10" height="2" fill="#A96E3B" />
+            <rect x="7" y="9" width="10" height="4" fill="#A96E3B" />
+            <rect x="9" y="13" width="6" height="4" fill="#A96E3B" />
             <rect x="11" y="17" width="2" height="2" fill="#A96E3B" />
-            <rect x="7"  y="9" width="2"  height="6" fill="#C4894E" />
+            <rect x="7" y="9" width="2" height="6" fill="#C4894E" />
           </svg>
         </div>
 

@@ -66,12 +66,12 @@ Build the LEAF & NUT Woodland Tic-Tac-Toe application from scratch. Tasks are or
   - [x] 6.5. Compose all components in the page with correct desktop layout (PlayerCard left, GameBoard center, PlayerCard right)
         _Requirements: 9.1, 9.2, 11.1_
 
-- [ ] 7. Implement responsive layout
-  - [ ] 7.1. Apply Tailwind responsive variants for desktop layout: three-column grid with player cards flanking the board
+- [x] 7. Implement responsive layout
+  - [x] 7.1. Apply Tailwind responsive variants for desktop layout: three-column grid with player cards flanking the board
         _Requirements: 11.1_
-  - [ ] 7.2. Apply Tailwind responsive variants for mobile layout: stacked single-column, compact player cards above board
+  - [x] 7.2. Apply Tailwind responsive variants for mobile layout: stacked single-column, compact player cards above board
         _Requirements: 11.2, 11.3, 11.4_
-  - [ ] 7.3. Verify no horizontal overflow on 375px viewport; ensure all buttons meet 44×44px minimum touch target
+  - [x] 7.3. Verify no horizontal overflow on 375px viewport; ensure all buttons meet 44×44px minimum touch target
         _Requirements: 11.3, 11.4_
 
 - [ ] 8. Apply woodland visual theme

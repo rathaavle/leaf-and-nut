@@ -1,4 +1,4 @@
-import type { ScoreState } from '../lib/gameTypes';
+import type { ScoreState } from "../lib/gameTypes";
 
 interface RoundInfoProps {
   round: number;
@@ -7,7 +7,7 @@ interface RoundInfoProps {
 
 export function RoundInfo({ round, scores }: RoundInfoProps) {
   return (
-    <div className="wooden-panel rounded-sm px-6 py-3 w-full max-w-2xl mx-auto">
+    <div className="wooden-panel rounded-sm px-6 py-3 w-full max-w-2xl mx-auto overflow-x-hidden">
       <div className="flex items-center justify-between gap-4 flex-wrap">
         {/* Round counter */}
         <div className="flex flex-col items-center gap-1">

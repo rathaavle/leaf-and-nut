@@ -1,5 +1,5 @@
-import type { CellValue } from '../lib/gameTypes';
-import { GameCell } from './GameCell';
+import type { CellValue } from "../lib/gameTypes";
+import { GameCell } from "./GameCell";
 
 interface GameBoardProps {
   board: CellValue[];
@@ -8,7 +8,12 @@ interface GameBoardProps {
   disabled: boolean;
 }
 
-export function GameBoard({ board, winningCells, onCellClick, disabled }: GameBoardProps) {
+export function GameBoard({
+  board,
+  winningCells,
+  onCellClick,
+  disabled,
+}: GameBoardProps) {
   return (
     <div
       role="grid"

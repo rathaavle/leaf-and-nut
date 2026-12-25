@@ -39,15 +39,54 @@ export default function Home() {
   const nutIsWinner = state.gameStatus === "won" && state.currentPlayer === "O";
 
   return (
-    <div className="min-h-screen flex flex-col items-center px-4 py-6 gap-4">
+    <div className="min-h-screen w-full overflow-x-hidden flex flex-col items-center px-4 py-6 gap-4">
       {/* Header */}
       <GameHeader />
 
       {/* Round + score strip */}
       <RoundInfo round={state.round} scores={state.scores} />
 
-      {/* Three-column play area: PlayerCard | GameBoard | PlayerCard */}
-      <div className="w-full max-w-2xl grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_minmax(0,1fr)] gap-4 items-center">
+      {/* ── Desktop layout (≥ 1024px): three-column grid ────────────────── */}
+      {/* ── Mobile layout  (< 1024px): compact card row + board below ───── */}
+
+      {/* Mobile: compact player cards side-by-side (hidden on lg+) */}
+      <div className="flex lg:hidden gap-3 w-full max-w-2xl">
+        <div className="flex-1 min-w-0">
+          <PlayerCard
+            player="X"
+            score={state.scores.X}
+            isActive={
+              state.gameStatus === "playing" && state.currentPlayer === "X"
+            }
+            isWinner={leafIsWinner}
+            compact
+          />
+        </div>
+        <div className="flex-1 min-w-0">
+          <PlayerCard
+            player="O"
+            score={state.scores.O}
+            isActive={
+              state.gameStatus === "playing" && state.currentPlayer === "O"
+            }
+            isWinner={nutIsWinner}
+            compact
+          />
+        </div>
+      </div>
+
+      {/* Mobile: board (hidden on lg+) */}
+      <div className="lg:hidden w-full max-w-2xl">
+        <GameBoard
+          board={state.board}
+          winningCells={state.winningCells}
+          onCellClick={handleCellClick}
+          disabled={boardDisabled}
+        />
+      </div>
+
+      {/* Desktop: three-column grid (hidden below lg) */}
+      <div className="hidden lg:grid w-full max-w-4xl grid-cols-[minmax(0,1fr)_minmax(0,2fr)_minmax(0,1fr)] gap-4 items-center">
         {/* LEAF player — left */}
         <PlayerCard
           player="X"
