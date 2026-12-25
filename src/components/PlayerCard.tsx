@@ -1,6 +1,5 @@
 import type { Player } from "../lib/gameTypes";
-import { LeafSVG } from "./LeafSVG";
-import { AcornSVG } from "./AcornSVG";
+import Image from "next/image";
 
 interface PlayerCardProps {
   player: Player;
@@ -60,7 +59,7 @@ export function PlayerCard({
       {/* Character artwork */}
       <div
         className={[
-          "flex items-center justify-center w-16 h-16 rounded-sm border-4 border-[#5A3520] bg-[#A0784A]",
+          "flex items-center justify-center w-35 h-35 rounded-sm",
           isWinner ? "winning-pulse" : "",
           isActive && !isWinner
             ? "animate-pulse motion-reduce:animate-none"
@@ -70,7 +69,17 @@ export function PlayerCard({
           .join(" ")}
         aria-hidden="true"
       >
-        {player === "X" ? <LeafSVG /> : <AcornSVG />}
+        <Image
+          src={
+            player === "X"
+              ? "/assets/characters/leaf_noBg.png"
+              : "/assets/characters/nut_noBg.png"
+          }
+          alt={player === "X" ? "Leaf character" : "Nut character"}
+          width={64}
+          height={64}
+          className="object-contain w-full h-full"
+        />
       </div>
 
       {/* Win count */}
